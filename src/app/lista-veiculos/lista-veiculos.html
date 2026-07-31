@@ -1,0 +1,17 @@
+<th>Placa</th>
+  <th>Serviço</th>
+  <th>Valor</th>
+</tr>
+
+<tr *ngFor="let v of veiculos">
+
+  <td>{{v.marca}}</td>
+  <td>{{v.modelo}}</td>
+  <td>{{v.ano}}</td>
+  <td>{{v.placa}}</td>
+  <td>{{v.servico}}</td>
+  <td>R$ {{v.valor}}</td>
+
+</tr>
+
+</table>
