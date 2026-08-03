@@ -1,17 +1,23 @@
-<th>Placa</th>
-  <th>Serviço</th>
-  <th>Valor</th>
-</tr>
+<table>
+  <thead>
+    <tr>
+      <th>Marca</th>
+      <th>Modelo</th>
+      <th>Ano</th>
+      <th>Placa</th>
+      <th>Serviço</th>
+      <th>Valor</th>
+    </tr>
+  </thead>
 
-<tr *ngFor="let v of veiculos">
-
-  <td>{{v.marca}}</td>
-  <td>{{v.modelo}}</td>
-  <td>{{v.ano}}</td>
-  <td>{{v.placa}}</td>
-  <td>{{v.servico}}</td>
-  <td>R$ {{v.valor}}</td>
-
-</tr>
-
+  <tbody>
+    <tr *ngFor="let veiculo of veiculos">
+      <td>{{ veiculo.marca }}</td>
+      <td>{{ veiculo.modelo }}</td>
+      <td>{{ veiculo.ano }}</td>
+      <td>{{ veiculo.placa }}</td>
+      <td>{{ veiculo.servico }}</td>
+      <td>{{ veiculo.valor }}</td>
+    </tr>
+  </tbody>
 </table>
