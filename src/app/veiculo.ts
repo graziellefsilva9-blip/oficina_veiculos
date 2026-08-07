@@ -3,4 +3,6 @@ export interface Veiculo {
   modelo: string;
   marca: string;
   ano: number;
+  servico:string;
+  valor:number;
 }

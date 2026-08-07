@@ -1,6 +1,7 @@
 import { Component } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { VeiculoService } from '../veiculo.service';
+import { Veiculo } from '../veiculo';
 
 @Component({
   selector: 'app-cadastro',
@@ -11,7 +12,7 @@ import { VeiculoService } from '../veiculo.service';
 })
 export class Cadastro {
 
-  veiculo = {
+  veiculo: Veiculo= {
     marca: '',
     modelo: '',
     ano: 0,
@@ -22,9 +23,11 @@ export class Cadastro {
 
   constructor(private service: VeiculoService) {}
 
-  cadastrar() {
+  cadastrar(): void {
 
-    this.service.adicionar(this.veiculo);
+    this.service.adicionar({...this.veiculo});
+
+    console.log('VEÍCULOS:', this.service.listar());
 
     alert('Veículo cadastrado com sucesso!');
 
