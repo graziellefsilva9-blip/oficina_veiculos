@@ -11,13 +11,26 @@
   </thead>
 
   <tbody>
-    <tr *ngFor="let veiculo of veiculos">
+    <tr *ngFor="let veiculo of veiculos; let i = index">
       <td>{{ veiculo.marca }}</td>
       <td>{{ veiculo.modelo }}</td>
       <td>{{ veiculo.ano }}</td>
       <td>{{ veiculo.placa }}</td>
       <td>{{ veiculo.servico }}</td>
       <td>{{ veiculo.valor }}</td>
+
+      <td class="acoes">
+
+        <button
+        class="btn-editar"
+        (click)="editar(i)">
+        Editar
+      </button>
+      <button class="btn-excluir"
+              (click)="excluir(i)">
+              Excluir
+            </button>
+      </td>
     </tr>
   </tbody>
 </table>

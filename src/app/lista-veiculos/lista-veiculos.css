@@ -1,24 +1,58 @@
-table{
-    width:100%;
-    border-collapse:collapse;
-    margin-top:30px;
-}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 30px;
+    background: white;
+  }
+  
+  thead {
+    background: #2563eb;
+    color: white;
+  }
+  
+  th,
+  td {
+    padding: 12px;
+    text-align: center;
+    border: 1px solid #ddd;
+  }
+  
+  tbody tr:nth-child(even) {
+    background: #f1f5f9;
+  }
+  
+  tbody tr:hover {
+    background: #dbeafe;
+  }
 
-thead{
-    background:#2563eb;
-    color:white;
-}
-
-th,
-td{
-    padding:12px;
-    text-align:center;
-}
-
-tbody tr:nth-child(even){
-    background:#f1f5f9;
-}
-
-tbody tr:hover{
-    background:#dbeafe;
-}
+  .acoes {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+  }
+  
+  .btn-editar,
+  .btn-excluir {
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    color: white;
+    font-weight: bold;
+  }
+  
+  .btn-editar {
+    background: #2563eb;
+  }
+  
+  .btn-excluir {
+    background: #dc2626;
+  }
+  
+  .btn-editar:hover {
+    background: #1d4ed8;
+  }
+  
+  .btn-excluir:hover {
+    background: #b91c1c;
+  }
